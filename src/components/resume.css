@@ -1,0 +1,142 @@
+.resume {
+	background-color: #fff;
+	padding: 28px 32px;
+	border-radius: 16px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+	width: 100%;
+}
+
+.resume-header {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+    background-color: transparent;
+}
+
+.resume-header h1 {
+	margin: 0;
+	font-size: 30px;
+	font-weight: 700;
+    background-color: transparent;
+}
+
+.resume-title-line {
+	flex: 1;
+	max-width: 220px;
+	height: 2px;
+	background: linear-gradient(90deg, #F97316 0%, #EF4444 100%);
+	border-radius: 2px;
+}
+
+.resume-top {
+	margin-top: 20px;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 28px;
+    background-color: transparent;
+}
+
+.resume-column {
+    background-color: transparent;
+}
+
+.resume-column-title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+    background-color: transparent;
+}
+
+.resume-column-title h2 {
+	margin: 0;
+	font-size: 24px;
+	font-weight: 700;
+    background-color: transparent;
+}
+
+.resume-icon {
+	color: #F97316;
+	font-size: 18px;
+    background-color: transparent;
+}
+
+.resume-cards {
+	margin-top: 24px;
+	display: grid;
+	gap: 16px;
+    background-color: transparent;
+}
+
+.resume-card {
+	background-color: #FCE2C1;
+	border-radius: 14px;
+	padding: 16px 18px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.resume-year {
+	display: block;
+	font-size: 16px;
+	color: #9A7A5A;
+	margin-bottom: 8px;
+    background-color: transparent;
+}
+
+.resume-role {
+	margin: 0 0 6px 0;
+	font-size: 17px;
+	font-weight: 700;
+	color: #1f1f1f;
+    background-color: transparent;
+}
+
+.resume-org {
+	margin: 0;
+	font-size: 15px;
+	color: #4a4a4a;
+    background-color: transparent;
+}
+
+.resume-skills {
+	margin-top: 36px;
+	padding-top: 22px;
+	border-top: 1px solid #ECECEC;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 28px;
+    background-color: transparent;
+    margin-bottom: 18px;
+}
+
+.skills-column {
+    background-color: transparent;
+}
+
+.skills-column h2 {
+	margin: 0 0 12px 0;
+	font-size: 24px;
+	font-weight: 700;
+    background-color: transparent;
+}
+
+.skills-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+    background-color: transparent;
+}
+
+.skill-pill {
+	background-color: #E8EEF6;
+	color: #3d3d3d;
+	font-size: 17px;
+	padding: 16px 14px;
+	border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+	.resume-top,
+	.resume-skills {
+		grid-template-columns: 1fr;
+	}
+}

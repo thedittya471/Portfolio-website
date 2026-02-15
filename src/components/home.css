@@ -1,0 +1,92 @@
+.home {
+	background-color: #fff;
+	padding: 28px 32px;
+	border-radius: 16px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+	width: 100%;
+}
+
+.section-title {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+    background-color: transparent;
+}
+
+.section-title h1 {
+	font-size: 30px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	margin: 0;
+    background-color: transparent;
+}
+
+.title-line {
+	width: 160px;
+	flex: none;
+	height: 2px;
+	background-color: #F97316;
+	border-radius: 2px;
+}
+
+.section-description {
+	margin-top: 12px;
+	background-color: transparent;
+}
+
+.section-description p {
+	margin: 0;
+	font-size: 18px;
+	line-height: 1.6;
+	color: #444;
+    background-color: transparent;
+}
+
+.work-title {
+	margin-top: 24px;
+	background-color: transparent;
+}
+
+.work-title h2 {
+	margin: 0;
+	font-size: 28px;
+	font-weight: 700;
+	background-color: transparent;
+}
+
+.work-cards {
+	margin-top: 34px;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 26px;
+    background-color: transparent;
+}
+
+.work-card {
+	background-color: #EBF2FA;
+	border-radius: 16px;
+	padding: 26px;
+	margin-bottom: 10px;
+}
+
+.work-card:first-child,
+.work-card:last-child {
+	background-color: #FFE7C2;
+}
+
+.work-card h3 {
+	margin: 0 0 8px 0;
+	font-size: 20px;
+	font-weight: 700;
+    background-color: transparent;
+}
+
+.work-card p {
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.5;
+	color: #444;
+    background-color: transparent;
+}
+
+

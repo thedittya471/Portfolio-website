@@ -1,0 +1,9 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 70px;
+    color: #323232;
+    line-height: 1.5;
+    font-family: 'raleway', sans-serif;
+}
