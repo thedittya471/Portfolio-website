@@ -1,22 +1,27 @@
+import HomePng from '../src/assets/home.png'
+import ResumePng from '../src/assets/resume.png'
+import WorkPng from '../src/assets/work.png'
+import ContactPng from '../src/assets/contact.png'
+
 const headerData = [
    {
         id: 1,
-        logo: 'src/assets/home.png',
+        logo: HomePng,
         title: 'Home'
    },
     {  
         id: 2,
-        logo: 'src/assets/resume.png',
+        logo: ResumePng,
         title: 'Resume'
     },
     {
         id: 3,
-        logo: 'src/assets/work.png',
+        logo: WorkPng,
         title: 'Work'
     },
     {
         id: 4,
-        logo: 'src/assets/contact.png',
+        logo: ContactPng,
         title: 'Contact'
     }  
 ]

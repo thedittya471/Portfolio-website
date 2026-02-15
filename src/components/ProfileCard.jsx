@@ -1,12 +1,13 @@
 import './profileCard.css'
 import { FaInstagram, FaTwitter, FaLinkedin, FaGithub } from 'react-icons/fa'
 import CardData from '../../data/data.js'
+import AvatarImg from '../assets/profile-avatar.png'
 
 const ProfileCard = () => {
   return (
     <div className='profile-card'>
       <div className='avatar'>
-        <img src='src/assets/profile-avatar.png' />
+        <img src={AvatarImg} alt='Profile Avatar' />
       </div>
       <h2 className='name'>Dittya Maity</h2>
       <h3 className='career-details'>FullStack Developer</h3>
